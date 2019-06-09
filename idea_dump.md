@@ -89,6 +89,10 @@ waterproofing things?
 
 a psychedelic mushroom that "takes you to a different place" where there are some more mushrooms to gather
 
+endurance stat that makes you have to rest less often
+* doing work fills up your exhaustion bar
+* after it fills, you stop work; not doing anything empties it out
+
 Plot:
   - You're a mushroom hobbyist, sneaking into a nature reserve rumoured to have strange and exotic fungi for mushroom-hunting.
   - Maybe a tutorial stage where you examine/gather a mushroom and move a square.
