@@ -1,4 +1,24 @@
-Mushroom stats!
+Upcoming features:
+- Form data for multiple drops
+- Multiple completion of tasks (in case we complete tasks too fast)
+- Cutscene framework... and cutscenes of course
+
+Discussed:
+- In the early game, you need to craft blueleaf ink to create a map to look around. There are also poolcaps in the first 
+area. You can craft poolcap water by using lots of poolcaps, and craft faux blueleaf tea by putting blueleaves into water.
+- Later, ambershine contains a combustible powder that creates a flame when doused in water, allowing you to create a 
+campfire out of a poolcap. 
+- Discuss whether boats and torches can break. If they break, either you return to your previous area, or the gathering 
+speed will be gated so much that you have to return anyway. If you need to craft lots of torches in your new area, this 
+will serve as a natural barrier, causing you to have to prepare before moving to the next level
+- A permanent torch can be made using glowring later in the game. Could there be mushrooms that only appear in the dark?
+- Stoneroses now soften when heated, and harden when hydrated and sealed with glue, allowing you to mould it. If you were to make a knife, it can be sharpened for a cheaper cost (by simply remoulding)
+- The starting knife can have infinite durability, but there is a magnetic mushroom that prevents its use mid-game.
+- Possibly bring back the combat system? Let mushrooms have defence, let knives deal critical hits and variable damage, 
+don't let durability decrease by a fixed amount. Implement leveling system?
+
+------------------------------------------
+Unused ideas:
 Categories:
 - Structural (tools, buildings)
   Machining table, requiring gears and rope and a sawblade
@@ -13,14 +33,6 @@ Categories:
   - Boil poisonous mushrooms to make them edible
   - Cooking fire, cooking pot, frying pan ? 
   Food as equipment slots? (1 food, 1 drink; as a later unlock, appetiser and dessert) (consumed over time)
-  Proc rate modifiers!
-  Buffs:
-  - Travel speed
-  - Plant speed
-  - Harvest speed
-  - Build speed
-  - ? (better keep one flavour in reserve for later features)
-  (scale duration, intensity?)
 - Terraforming (improves growing environment) (consumed over time by growing other mushrooms)
   - Fertility (red)
   - Moisture (blue)
@@ -46,14 +58,6 @@ Crafting
 
 a location atop the mushroom trees, which you need climbing gear to get to
 
-the return from picking mushrooms depends on your drop rate
-combat as a metaphor for picking mushrooms?  crit rate, dps, drop rate.  players love combat
-- your "hp" is the durability of your tools
-- particularly tough mushrooms "attack" you, making your tools get damaged when harvesting them
-- when durability reaches 0, tool needs to be sharpened again using whetstones (crafted from resources) to boost durability back up
-- some skill that makes you take less durability damage from harvesting?  or just crafting better tools
-and then extracting the materials from a mushroom also has a return rate based on extraction skill
-
 crafting your first item in any one slot should be a big thing, like the slot doesn't exist before that point so it's essentially innovating a new slot
 
 before unlocking an area's mushrooms, you have to explore it first?  idk
@@ -65,10 +69,6 @@ have a gather stat that's your modified gather level by equipment bonuses and af
 research mushrooms at the journal, consuming blueleaf ink and some of that mushroom
 cost increases with every research
 provides a gather speed improvement?  new recipes?  other stuff
-  
-Move map to being a modal with the button only being unlocked when you craft a map
-Make time clickable to redraw that log
-map is drawn in journal with blueleaf ink
 
 bigger shrooms are too big to cut with a knife, craft an axe first
   
@@ -98,3 +98,11 @@ Plot:
   - Maybe a tutorial stage where you examine/gather a mushroom and move a square.
   - Suddenly, a park ranger appears!  Get chased until you lose them by falling down a hole.  (the ranger did not see you fell down a hole, so no rescue is coming)
   - Survive in cave until you can build a way out?
+
+---------------------------------
+Implemented features (remove this section later)
+- Buffs: Harvest and build speed. Other speeds can be easily implemented. Currently rate of completion is being scaled
+in an additive manner. Might rework if new features are added. 
+- Map is now moved to a modal window, so you can only open it once you craft the map.
+- Equipment now have durability, and you deal fixed damage to a mushroom. The mushroom also returns to full health 
+when you are done. 
